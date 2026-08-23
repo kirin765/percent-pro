@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Percent Pro</string>
+
+    <string name="tab_discount">Discount</string>
+    <string name="tab_percent">Percent</string>
+    <string name="tab_vat">VAT</string>
+
+    <string name="hint_list_price">List price</string>
+    <string name="hint_percent_off">Discount (%)</string>
+    <string name="label_final_price">Final price</string>
+    <string name="label_saved">You save</string>
+
+    <string name="section_portion">Part is what % of whole</string>
+    <string name="hint_part">Part</string>
+    <string name="hint_whole">Whole</string>
+    <string name="label_percent">Percent</string>
+
+    <string name="section_change">Change rate (before → after)</string>
+    <string name="hint_before">Before</string>
+    <string name="hint_after">After</string>
+    <string name="label_increase">Increase</string>
+    <string name="label_decrease">Decrease</string>
+
+    <string name="hint_amount">Amount</string>
+    <string name="section_vat_add">Add VAT (+10%)</string>
+    <string name="section_vat_remove">Remove VAT (split 10%)</string>
+    <string name="label_gross">Gross (incl. VAT)</string>
+    <string name="label_net">Net (excl. VAT)</string>
+    <string name="label_vat">VAT</string>
+
+    <string name="enter_values">Enter values</string>
+    <string name="action_save">Save to history</string>
+    <string name="action_clear">Clear</string>
+    <string name="section_history">Recent</string>
+    <string name="history_empty">No saved calculations</string>
+
+    <string name="hist_discount">Discount: %1$s −%2$s%% → %3$s</string>
+    <string name="hist_percent">Percent: %1$s / %2$s = %3$s%%</string>
+    <string name="hist_change">Change: %1$s → %2$s = %3$s%%</string>
+    <string name="hist_vat">VAT: %1$s → incl %2$s / excl %3$s</string>
+
+    <!-- 광고 단위 ID: 번역 대상 아님 -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_interstitial_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+</resources>

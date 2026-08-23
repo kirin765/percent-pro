@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">퍼센트 프로</string>
+
+    <!-- AdMob test IDs -->
+
+
+
+
+    <string name="tab_discount">할인</string>
+    <string name="tab_percent">퍼센트</string>
+    <string name="tab_vat">부가세</string>
+
+    <string name="hint_list_price">정가</string>
+    <string name="hint_percent_off">할인율 (%)</string>
+    <string name="label_final_price">할인가</string>
+    <string name="label_saved">절약액</string>
+
+    <string name="section_portion">부분이 전체의 몇 %</string>
+    <string name="hint_part">부분</string>
+    <string name="hint_whole">전체</string>
+    <string name="label_percent">비율</string>
+
+    <string name="section_change">증감률 (전 → 후)</string>
+    <string name="hint_before">변경 전</string>
+    <string name="hint_after">변경 후</string>
+    <string name="label_increase">증가율</string>
+    <string name="label_decrease">감소율</string>
+
+    <string name="hint_amount">금액</string>
+    <string name="section_vat_add">부가세 포함 (10% 추가)</string>
+    <string name="section_vat_remove">부가세 제외 (10% 분리)</string>
+    <string name="label_gross">공급가+세액</string>
+    <string name="label_net">공급가액</string>
+    <string name="label_vat">부가세</string>
+
+    <string name="enter_values">값을 입력하세요</string>
+    <string name="action_save">기록 저장</string>
+    <string name="action_clear">지우기</string>
+    <string name="section_history">최근 계산</string>
+    <string name="history_empty">저장된 계산이 없습니다</string>
+
+    <string name="hist_discount">할인: %1$s원 −%2$s%% → %3$s원</string>
+    <string name="hist_percent">비율: %1$s / %2$s = %3$s%%</string>
+    <string name="hist_change">증감: %1$s → %2$s = %3$s%%</string>
+    <string name="hist_vat">부가세: %1$s → 포함 %2$s / 제외 %3$s</string>
+</resources>

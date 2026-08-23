@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">パーセント Pro</string>
+
+    <string name="tab_discount">割引</string>
+    <string name="tab_percent">パーセント</string>
+    <string name="tab_vat">消費税</string>
+
+    <string name="hint_list_price">定価</string>
+    <string name="hint_percent_off">割引率 (%)</string>
+    <string name="label_final_price">割引後価格</string>
+    <string name="label_saved">お得額</string>
+
+    <string name="section_portion">全体に占める割合</string>
+    <string name="hint_part">部分</string>
+    <string name="hint_whole">全体</string>
+    <string name="label_percent">割合</string>
+
+    <string name="section_change">増減率 (前 → 後)</string>
+    <string name="hint_before">変更前</string>
+    <string name="hint_after">変更後</string>
+    <string name="label_increase">増加率</string>
+    <string name="label_decrease">減少率</string>
+
+    <string name="hint_amount">金額</string>
+    <string name="section_vat_add">消費税を含める (10% 加算)</string>
+    <string name="section_vat_remove">消費税を分離する (10% 内税)</string>
+    <string name="label_gross">税込価格</string>
+    <string name="label_net">税抜価格</string>
+    <string name="label_vat">消費税</string>
+
+    <string name="enter_values">数値を入力してください</string>
+    <string name="action_save">履歴に保存</string>
+    <string name="action_clear">クリア</string>
+    <string name="section_history">最近の計算</string>
+    <string name="history_empty">保存された計算はありません</string>
+
+    <string name="hist_discount">割引: %1$s −%2$s%% → %3$s</string>
+    <string name="hist_percent">割合: %1$s / %2$s = %3$s%%</string>
+    <string name="hist_change">増減: %1$s → %2$s = %3$s%%</string>
+    <string name="hist_vat">消費税: %1$s → 税込 %2$s / 税抜 %3$s</string>
+</resources>
